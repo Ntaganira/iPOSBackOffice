@@ -15,7 +15,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="_csrf" th:content="${_csrf != null ? _csrf.token : ''}">
     <meta name="_csrf_header" th:content="${_csrf != null ? _csrf.headerName : ''}">
-    <title th:text="${title} + ' - iPOS'">iPOS</title>
+    <title th:text="${title} + ' - Culuza'">Culuza</title>
     <script>
         (function () {
             var t = localStorage.getItem('ipos-theme');
@@ -94,10 +94,9 @@
 <div th:replace="~{fragments/toasts :: toasts}"></div>
 
 <aside class="sidebar">
-    <a class="sidebar-brand" href="/dashboard">
-        <span class="logo-icon" th:if="${shop.logoPath == null}">iP</span>
-        <img class="logo-image" th:if="${shop.logoPath != null}" th:src="@{'/files/' + ${shop.logoPath}}" alt="Logo">
-        <h2><span>i</span>POS</h2>
+    <a class="sidebar-brand" href="/dashboard" aria-label="Culuza Smart Invoice">
+        <img class="brand-logo" th:src="@{/images/branding/culuza-logo-white-gold.png}" alt="Culuza Smart Invoice" width="440" height="280">
+        <img class="brand-icon" th:src="@{/images/branding/culuza-icon.png}" alt="" width="256" height="256">
     </a>
     <nav class="sidebar-menu" sec:authorize="isAuthenticated()">
         <div class="menu-label" th:text="#{menu.main}">Main menu</div>
@@ -388,9 +387,9 @@
             </div>
             <a class="profile" href="/profile" sec:authorize="isAuthenticated()">
                 <div class="avatar">
+                    <span class="avatar-initials" th:text="${profileInitials}">A</span>
                     <img th:if="${currentUser != null and currentUser.avatarPath != null}" class="avatar-img"
-                         th:src="@{'/files/' + ${currentUser.avatarPath}}" alt="">
-                    <span th:if="${currentUser == null or currentUser.avatarPath == null}" th:text="${profileInitials}" style="font-size:14px">A</span>
+                         th:src="@{'/files/' + ${currentUser.avatarPath}}" alt="" onerror="this.style.display='none'">
                 </div>
                 <div class="info">
                     <div class="name" th:text="${profileFullName}">Administrator</div>

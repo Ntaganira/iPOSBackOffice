@@ -42,6 +42,10 @@ public class SecurityConfig {
         http
                 .authorizeHttpRequests(auth -> auth
                         .requestMatchers(
+                                "/",
+                                "/index",
+                                "/setup",
+                                "/support",
                                 "/css/**",
                                 "/js/**",
                                 "/images/**",

@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+
+<!--
+  - Project   : iPOS - Point of Sale, Stock and Back-Office
+  - Package   : templates
+  - File      : support.html
+  - Date      : 2026. 12. 27.
+  - User      : Heritier NTAGANIRA
+  - Desc      : Public Kora Smart help center and support page.
+-->
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#11244C">
+    <meta name="description" content="Get help with Kora Smart Client and Culuza Smart Invoice: browse setup guides, VSDC sync tips, printer help, and contact support.">
+    <title>Support | Kora Smart Client</title>
+    <link rel="icon" type="image/png" th:href="@{/images/branding/culuza-icon.png}" href="/images/branding/culuza-icon.png">
+    <link rel="stylesheet" th:href="@{/css/landing.css}" href="/css/landing.css">
+    <link rel="stylesheet" th:href="@{/css/support.css}" href="/css/support.css">
+    <script defer th:src="@{/js/site.js}" src="/js/site.js"></script>
+    <script defer th:src="@{/js/support.js}" src="/js/support.js"></script>
+</head>
+<body class="site-page support-page">
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header" id="top">
+    <div class="landing-container nav-inner">
+        <a class="brand" th:href="@{/}" href="/" aria-label="Culuza Smart Invoice home">
+            <img class="brand-logo" th:src="@{/images/branding/culuza-logo-white-gold.png}"
+                 src="/images/branding/culuza-logo-white-gold.png"
+                 alt="Culuza Smart Invoice" width="440" height="280">
+        </a>
+
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+            <a th:href="@{/}" href="/">Home</a>
+            <a href="/#downloads">Downloads</a>
+            <a th:href="@{/setup}" href="/setup">Setup Guide</a>
+            <a class="is-active" th:href="@{/support}" href="/support">Support</a>
+            <a class="button button-outline button-nav" th:href="@{/login}" href="/login">
+                Open Web App
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M5 12h14"></path>
+                    <path d="m13 6 6 6-6 6"></path>
+                </svg>
+            </a>
+        </nav>
+    </div>
+</header>
+
+<main id="main">
+    <section class="page-hero support-hero" aria-labelledby="support-title">
+        <span class="hero-rings hero-rings-right" aria-hidden="true"></span>
+
+        <div class="landing-container page-hero-content">
+            <h1 id="support-title">How can we help you today?</h1>
+
+            <div class="support-search">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="11" cy="11" r="7"></circle>
+                    <path d="m20 20-3.5-3.5"></path>
+                </svg>
+                <label class="sr-only" for="support-search-input">Search help topics</label>
+                <input id="support-search-input" type="search" autocomplete="off"
+                       placeholder="Search guides, VSDC error codes, thermal printer setup, or TIN onboarding...">
+            </div>
+
+            <div class="popular-row" aria-label="Popular topics">
+                <span class="popular-label">Popular:</span>
+                <button class="popular-pill" type="button" data-query="VSDC">VSDC Sync</button>
+                <button class="popular-pill" type="button" data-query="80mm">80mm Printer</button>
+                <button class="popular-pill" type="button" data-query="Credit Notes">Credit Notes</button>
+                <button class="popular-pill" type="button" data-query="Offline">Offline Mode</button>
+                <button class="popular-pill" type="button" data-query="Branch">Branch Setup</button>
+            </div>
+
+            <div class="status-pill">
+                <span class="status-dot" aria-hidden="true"></span>
+                All Systems Operational — VSDC Gateway &amp; Cloud Sync Online
+            </div>
+        </div>
+    </section>
+
+    <section class="support-section" aria-labelledby="topics-title">
+        <div class="landing-container support-container">
+            <div class="topics-head">
+                <h2 id="topics-title">Browse Help Topics</h2>
+                <p>Find instant answers, tutorials, and troubleshooting guides</p>
+            </div>
+
+            <div class="topic-grid" id="topic-grid">
+                <a class="topic-card" href="#ticket-form" data-category="Installation &amp; TIN Setup"
+                   data-search="Getting Started TIN Setup Install Kora Smart initialize branch 00 configure user roles">
+                    <span class="topic-icon" aria-hidden="true">
+                        <svg class="icon" viewBox="0 0 24 24">
+                            <path d="M12 3c3.5 2.4 5.5 6 5.5 10 0 2.5-1.2 4.8-3.2 6.2L12 21l-2.3-1.8A7.7 7.7 0 0 1 6.5 13c0-4 2-7.6 5.5-10Z"></path>
+                            <path d="M9.2 13.2 12 16l2.8-2.8"></path>
+                            <path d="M12 8v5"></path>
+                        </svg>
+                    </span>
+                    <div>
+                        <h3>Getting Started &amp; TIN Setup</h3>
+                        <p>Install Kora Smart, initialize branch 00, and configure user roles.</p>
+                        <span class="topic-count">6 articles <span aria-hidden="true">→</span></span>
+                    </div>
+                </a>
+
+                <a class="topic-card" href="#ticket-form" data-category="EBM Receipt / Credit Note"
+                   data-search="Sales Credit Debit Notes Issue EBM receipts partial credit notes multi-currency invoices">
+                    <span class="topic-icon" aria-hidden="true">
+                        <svg class="icon" viewBox="0 0 24 24">
+                            <path d="M6 3h12v18l-3-1.8L12 21l-3-1.8L6 21V3Z"></path>
+                            <path d="M9 8h6"></path>
+                            <path d="M9 12h6"></path>
+                        </svg>
+                    </span>
+                    <div>
+                        <h3>Sales, Credit &amp; Debit Notes</h3>
+                        <p>Issue EBM receipts, partial credit notes, and multi-currency invoices.</p>
+                        <span class="topic-count">8 articles <span aria-hidden="true">→</span></span>
+                    </div>
+                </a>
+
+                <a class="topic-card" href="#ticket-form" data-category="VSDC / EBM Error"
+                   data-search="VSDC Sync Error Codes Troubleshoot offline queues certificates VSDC result codes">
+                    <span class="topic-icon" aria-hidden="true">
+                        <svg class="icon" viewBox="0 0 24 24">
+                            <path d="M7 7a9 9 0 0 1 14 4"></path>
+                            <path d="M17 17a9 9 0 0 1-14-4"></path>
+                            <path d="m21 8-4 3-3-4"></path>
+                            <path d="m3 16 4-3 3 4"></path>
+                        </svg>
+                    </span>
+                    <div>
+                        <h3>VSDC Sync &amp; Error Codes</h3>
+                        <p>Troubleshoot offline queues, certificates, and VSDC result codes.</p>
+                        <span class="topic-count">12 articles <span aria-hidden="true">→</span></span>
+                    </div>
+                </a>
+
+                <a class="topic-card" href="#ticket-form" data-category="Printer / Hardware"
+                   data-search="Thermal Printers POS Hardware Connect 80mm USB Bluetooth receipt printers A4 layouts">
+                    <span class="topic-icon" aria-hidden="true">
+                        <svg class="icon" viewBox="0 0 24 24">
+                            <path d="M6 9V3h12v6"></path>
+                            <rect x="3" y="9" width="18" height="8" rx="2"></rect>
+                            <path d="M6 14h12v7H6z"></path>
+                        </svg>
+                    </span>
+                    <div>
+                        <h3>Thermal Printers &amp; POS Hardware</h3>
+                        <p>Connect 80mm USB/Bluetooth receipt printers and A4 layouts.</p>
+                        <span class="topic-count">5 articles <span aria-hidden="true">→</span></span>
+                    </div>
+                </a>
+
+                <a class="topic-card" href="#ticket-form" data-category="Stock &amp; Item Classification"
+                   data-search="Stock Item Classification Register item codes tax types A B C D stock levels">
+                    <span class="topic-icon" aria-hidden="true">
+                        <svg class="icon" viewBox="0 0 24 24">
+                            <path d="m12 3 8 4.5v9L12 21l-8-4.5v-9L12 3Z"></path>
+                            <path d="m4 7.5 8 4.5 8-4.5"></path>
+                            <path d="M12 12v9"></path>
+                        </svg>
+                    </span>
+                    <div>
+                        <h3>Stock &amp; Item Classification</h3>
+                        <p>Register item codes, tax types (A, B, C, D), and stock levels.</p>
+                        <span class="topic-count">7 articles <span aria-hidden="true">→</span></span>
+                    </div>
+                </a>
+
+                <a class="topic-card" href="#ticket-form" data-category="Account &amp; Security"
+                   data-search="Account Roles Security Manage passwords session timeouts multi-branch permissions">
+                    <span class="topic-icon" aria-hidden="true">
+                        <svg class="icon" viewBox="0 0 24 24">
+                            <rect x="5" y="10" width="14" height="10" rx="2"></rect>
+                            <path d="M8 10V7a4 4 0 0 1 8 0v3"></path>
+                            <circle cx="12" cy="15" r="1.2"></circle>
+                        </svg>
+                    </span>
+                    <div>
+                        <h3>Account, Roles &amp; Security</h3>
+                        <p>Manage passwords, session timeouts, and multi-branch permissions.</p>
+                        <span class="topic-count">4 articles <span aria-hidden="true">→</span></span>
+                    </div>
+                </a>
+            </div>
+
+            <p class="topics-empty" id="topics-empty" hidden>No help topics match your search. Try another keyword or submit a support ticket below.</p>
+
+            <div class="support-lower">
+                <div class="support-channels">
+                    <article class="channel-card whatsapp-card">
+                        <span class="channel-badge">WhatsApp Live Support</span>
+                        <h2>Fastest response for urgent POS &amp; billing issues</h2>
+                        <a class="button whatsapp-button" href="https://wa.me/250788000000" target="_blank" rel="noopener noreferrer">
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M20 11.8a8 8 0 0 1-11.9 7L4 20l1.3-4A8 8 0 1 1 20 11.8Z"></path>
+                                <path d="M9 9c.3 2.5 2.5 4.7 5 5l1-1.2 1.8.8-.4 1.4c-1.2.7-2.9.4-4.7-.5A8 8 0 0 1 8.2 11c-.9-1.8-1.2-3.5-.5-4.7l1.4-.4.8 1.8L9 9Z"></path>
+                            </svg>
+                            Chat on WhatsApp
+                        </a>
+                        <p class="channel-hours">Mon–Sat · 08:00 – 20:00 CAT</p>
+                    </article>
+
+                    <article class="channel-card helpline-card">
+                        <span class="channel-heading">
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"></path>
+                            </svg>
+                            Direct Helpline &amp; Remote Setup
+                        </span>
+                        <a class="contact-row" href="tel:+250788000000">
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"></path>
+                            </svg>
+                            +250 788 000 000
+                        </a>
+                        <a class="contact-row" href="mailto:support@culuza.rw">
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+                                <path d="m4 7 8 6 8-6"></path>
+                            </svg>
+                            support@culuza.rw
+                        </a>
+                        <a class="remote-link" href="mailto:support@culuza.rw?subject=AnyDesk%20Remote%20Session%20Request">
+                            Request AnyDesk Remote Session <span aria-hidden="true">→</span>
+                        </a>
+                    </article>
+                </div>
+
+                <article class="ticket-card" id="ticket-form">
+                    <h2>Submit a Support Ticket</h2>
+                    <p>Can't find what you need? Our team is ready to help.</p>
+
+                    <form class="ticket-form" id="support-ticket-form" novalidate>
+                        <div class="ticket-grid">
+                            <label class="sr-only" for="ticket-name">Full Name</label>
+                            <input id="ticket-name" name="fullName" type="text" placeholder="Full Name" autocomplete="name" required>
+
+                            <label class="sr-only" for="ticket-business">Business / Organization Name</label>
+                            <input id="ticket-business" name="business" type="text" placeholder="Business / Organization Name" autocomplete="organization" required>
+
+                            <label class="sr-only" for="ticket-tin">TIN (Optional)</label>
+                            <input id="ticket-tin" name="tin" type="text" inputmode="numeric" placeholder="TIN (Optional)" autocomplete="off">
+
+                            <label class="sr-only" for="ticket-platform">Platform</label>
+                            <select id="ticket-platform" name="platform" required>
+                                <option value="" selected disabled>Platform: Windows / macOS / Android / iOS / Web</option>
+                                <option value="Windows">Windows</option>
+                                <option value="macOS">macOS</option>
+                                <option value="Android">Android</option>
+                                <option value="iOS">iOS / iPadOS</option>
+                                <option value="Web">Web</option>
+                            </select>
+
+                            <label class="sr-only" for="ticket-category">Issue Category</label>
+                            <select id="ticket-category" name="category" class="ticket-full" required>
+                                <option value="VSDC / EBM Error" selected>Issue Category: VSDC / EBM Error</option>
+                                <option value="Installation &amp; TIN Setup">Installation &amp; TIN Setup</option>
+                                <option value="EBM Receipt / Credit Note">Sales, Credit &amp; Debit Notes</option>
+                                <option value="Printer / Hardware">Thermal Printer &amp; POS Hardware</option>
+                                <option value="Stock &amp; Item Classification">Stock &amp; Item Classification</option>
+                                <option value="Account &amp; Security">Account, Roles &amp; Security</option>
+                            </select>
+
+                            <label class="sr-only" for="ticket-message">Message / Describe your issue</label>
+                            <textarea id="ticket-message" name="message" class="ticket-full" rows="3" placeholder="Message / Describe your issue" required></textarea>
+
+                            <label class="attachment-field ticket-full" for="ticket-attachment">
+                                <input id="ticket-attachment" name="attachment" type="file" accept=".png,.jpg,.jpeg,.pdf,image/png,image/jpeg,application/pdf">
+                                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="m20 11-8.5 8.5a5 5 0 0 1-7-7L13 4a3.5 3.5 0 0 1 5 5l-8.5 8.5a2 2 0 0 1-2.8-2.8L14.5 7"></path>
+                                </svg>
+                                <span id="ticket-attachment-name">Attach Screenshot (PNG, JPG, PDF)</span>
+                            </label>
+                        </div>
+
+                        <button class="button button-gold ticket-submit" type="submit">
+                            Submit Support Ticket
+                            <span aria-hidden="true">→</span>
+                        </button>
+                    </form>
+                </article>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer" id="support">
+    <div class="landing-container footer-inner">
+        <div class="footer-brand">
+            <strong>Kora Smart Client</strong>
+            <span>Culuza Smart Invoice</span>
+        </div>
+        <div class="footer-center">Rwanda Revenue Authority VSDC Compatible</div>
+        <div class="footer-right">
+            <span>&copy; 2026 Culuza. All rights reserved.</span>
+        </div>
+    </div>
+</footer>
+
+<div class="landing-toast" id="landing-toast" role="status" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>

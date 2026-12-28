@@ -23,6 +23,7 @@ class ThemePaletteTest {
     private static final List<String[]> PRESETS = List.of(
             new String[]{"#BE5103", "#FFCE1B", "#069494", "#B7410E"},
             new String[]{"#D4AF37", "#BDB76B", "#FDFBD4", "#CE8946"},
+            new String[]{"#F5A623", "#0F234C", "#F7F8FB", "#FFFFFF"},
             new String[]{"#D47E30", "#8D5A2B", "#FDFBD4", "#FFFEF7"},
             new String[]{"#FFFF66", "#FFE566", "#D6D58B", "#B3B347"},
             new String[]{"#BE5103", "#8C4C1F", "#544823", "#332216"},
@@ -75,9 +76,9 @@ class ThemePaletteTest {
     void invalidValuesFallBackToTheDefaultPalette() {
         ThemePalette palette = ThemePalette.from("teal", null, "#12345", "#FAFAFA");
 
-        assertThat(palette.primary()).isEqualTo("#D47E30");
-        assertThat(palette.secondary()).isEqualTo("#8D5A2B");
-        assertThat(palette.background()).isEqualTo("#FDFBD4");
+        assertThat(palette.primary()).isEqualTo("#F5A623");
+        assertThat(palette.secondary()).isEqualTo("#0F234C");
+        assertThat(palette.background()).isEqualTo("#F7F8FB");
         assertThat(palette.surface()).isEqualTo("#FAFAFA");
     }
 

@@ -36,10 +36,10 @@ public record ThemePalette(
     private static final Pattern HEX = Pattern.compile("^#[0-9A-F]{6}$");
 
     public static ThemePalette from(String primary, String secondary, String background, String surface) {
-        String primaryColor = normalize(primary, "#D47E30");
-        String secondaryColor = normalize(secondary, "#8D5A2B");
-        String backgroundColor = normalize(background, "#FDFBD4");
-        String surfaceColor = normalize(surface, "#FFFEF7");
+        String primaryColor = normalize(primary, "#F5A623");
+        String secondaryColor = normalize(secondary, "#0F234C");
+        String backgroundColor = normalize(background, "#F7F8FB");
+        String surfaceColor = normalize(surface, "#FFFFFF");
 
         String backgroundInk = bestInk(backgroundColor);
         String surfaceInk = bestInk(surfaceColor);

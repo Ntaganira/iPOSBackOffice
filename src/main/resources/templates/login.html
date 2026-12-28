@@ -12,7 +12,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title th:text="#{login.welcome}">iPOS Back Office</title>
+    <title th:text="#{login.welcome}">Culuza Back Office</title>
+    <link rel="icon" type="image/png" th:href="@{/images/branding/culuza-icon.png}">
     <script>
         (function () {
             var t = localStorage.getItem('ipos-theme');
@@ -30,11 +31,8 @@
     <section class="login-brand" aria-labelledby="brand-title">
         <div class="brand-top">
             <div class="brand-lockup">
-                <span class="ipos-mark" aria-hidden="true">iP</span>
-                <div class="brand-name">
-                    <strong>iPOS</strong>
-                    <span th:text="#{login.brand.tagline}">Point of Sale Back Office</span>
-                </div>
+                <img class="brand-logo" th:src="@{/images/branding/culuza-logo-white-gold.png}"
+                     alt="Culuza Smart Invoice" width="440" height="280">
             </div>
             <span class="brand-motto" th:text="#{login.brand.motto}">Faster · Smarter · Together</span>
         </div>
@@ -44,7 +42,7 @@
                 <span th:text="#{login.brand.title}">Every sale, every terminal,</span>
                 <span class="accent" th:text="#{login.brand.titleAccent}">in one place.</span>
             </h1>
-            <p th:text="#{login.brand.subtitle}">iPOS connects invoices, stock movements, and shift closings from your terminals and turns them into clear, daily reporting.</p>
+            <p th:text="#{login.brand.subtitle}">Culuza connects invoices, stock movements, and shift closings from your terminals and turns them into clear, daily reporting.</p>
         </div>
 
         <ul class="brand-features">
@@ -122,7 +120,7 @@
                     </div>
                 </div>
             </div>
-            <p class="brand-footer" th:text="#{login.brand.copyright(${#dates.year(#dates.createNow())})}">© 2026 iPOS. All rights reserved.</p>
+            <p class="brand-footer" th:text="#{login.brand.copyright(${currentYear.toString()})}">© 2026 Culuza. All rights reserved.</p>
         </div>
     </section>
 
@@ -164,23 +162,20 @@
 
         <div class="login-card">
             <div class="login-brandmark">
-                <span class="ipos-mark ipos-mark-lg" aria-hidden="true">iP</span>
-                <div class="login-brandmark-text">
-                    <strong>iPOS</strong>
-                    <span th:text="#{login.brand.tagline}">Point of Sale Back Office</span>
-                </div>
+                <img class="brandmark-logo" th:src="@{/images/branding/culuza-logo-navy-gold.png}"
+                     alt="Culuza Smart Invoice" width="440" height="280">
             </div>
 
             <header class="login-header">
                 <h1 id="login-title" th:text="#{login.title}">Welcome back</h1>
-                <p th:text="#{login.subtitle}">Sign in to your iPOS back office account.</p>
+                <p th:text="#{login.subtitle}">Sign in to your Culuza back office account.</p>
             </header>
 
             <div class="login-alert" th:if="${param.error}" th:text="#{login.error}">Invalid email or password.</div>
             <div class="login-alert" th:if="${param.tenantDisabled}" th:text="#{login.tenantDisabled}">This account is not active.</div>
             <div class="login-alert ok" th:if="${param.logout}" th:text="#{login.logout}">You have been logged out.</div>
-            <div class="login-alert" th:if="${param.timeout}" th:text="#{login.timeout}">Your session expired.</div>
-            <div class="login-alert" th:if="${param.expired}" th:text="#{login.expired}">Your session expired.</div>
+            <div class="login-alert warning" th:if="${param.timeout}" th:text="#{login.timeout}">Your session expired.</div>
+            <div class="login-alert warning" th:if="${param.expired}" th:text="#{login.expired}">Your session expired.</div>
 
             <form th:action="@{/login}" method="post" class="login-form">
                 <div class="login-field">

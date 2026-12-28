@@ -109,7 +109,57 @@ class WebPagesTest extends AbstractIntegrationTest {
         mockMvc.perform(get("/login"))
                 .andExpect(status().isOk())
                 .andExpect(view().name("login"))
-                .andExpect(content().string(containsString("iPOS")));
+                .andExpect(content().string(containsString("Culuza")))
+                .andExpect(content().string(containsString("/images/branding/culuza-logo-white-gold.png")))
+                .andExpect(content().string(containsString("/images/branding/culuza-logo-navy-gold.png")));
+    }
+
+    @Test
+    void landingPageRendersForVisitors() throws Exception {
+        mockMvc.perform(get("/"))
+                .andExpect(status().isOk())
+                .andExpect(view().name("index"))
+                .andExpect(content().string(containsString("Download Kora Smart Client")))
+                .andExpect(content().string(containsString("/images/branding/culuza-logo-white-gold.png")))
+                .andExpect(content().string(containsString("/images/branding/culuza-icon.png")))
+                .andExpect(content().string(containsString("href=\"/setup\"")))
+                .andExpect(content().string(containsString("href=\"/support\"")))
+                .andExpect(content().string(containsString("Open Web App")))
+                .andExpect(content().string(containsString("Launch Web App")))
+                .andExpect(content().string(containsString("href=\"/login\"")))
+                .andExpect(content().string(containsString("data:image/svg+xml;base64,")))
+                .andExpect(content().string(not(containsString("<th:"))));
+        mockMvc.perform(get("/index"))
+                .andExpect(status().isOk())
+                .andExpect(view().name("index"));
+    }
+
+    @Test
+    void setupGuidePageRendersForVisitors() throws Exception {
+        mockMvc.perform(get("/setup"))
+                .andExpect(status().isOk())
+                .andExpect(view().name("setup"))
+                .andExpect(content().string(containsString("Kora Smart Setup Guide")))
+                .andExpect(content().string(containsString("Initialize Device")))
+                .andExpect(content().string(containsString("Print Test Receipt")))
+                .andExpect(content().string(containsString("/images/branding/culuza-logo-white-gold.png")))
+                .andExpect(content().string(containsString("/js/setup.js")))
+                .andExpect(content().string(containsString("href=\"/support\"")))
+                .andExpect(content().string(not(containsString("<th:"))));
+    }
+
+    @Test
+    void supportPageRendersForVisitors() throws Exception {
+        mockMvc.perform(get("/support"))
+                .andExpect(status().isOk())
+                .andExpect(view().name("support"))
+                .andExpect(content().string(containsString("How can we help you today?")))
+                .andExpect(content().string(containsString("Browse Help Topics")))
+                .andExpect(content().string(containsString("Submit a Support Ticket")))
+                .andExpect(content().string(containsString("/images/branding/culuza-logo-white-gold.png")))
+                .andExpect(content().string(containsString("/js/support.js")))
+                .andExpect(content().string(containsString("href=\"/setup\"")))
+                .andExpect(content().string(not(containsString("<th:"))));
     }
 
     @Test

@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+
+<!--
+  - Project   : iPOS - Point of Sale, Stock and Back-Office
+  - Package   : templates
+  - File      : index.html
+  - Date      : 2026. 12. 27.
+  - User      : Heritier NTAGANIRA
+  - Desc      : Public Kora Smart Client landing page.
+-->
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#11244C">
+    <meta name="description" content="Download Kora Smart Client from Culuza Smart Invoice to issue EBM receipts, manage stock, and stay synced with VSDC across desktop, mobile, and POS devices.">
+    <title>Kora Smart Client | Culuza Smart Invoice</title>
+    <link rel="icon" type="image/png" th:href="@{/images/branding/culuza-icon.png}" href="/images/branding/culuza-icon.png">
+    <link rel="preload" as="image" th:href="@{/images/branding/culuza-logo-white-gold.png}" href="/images/branding/culuza-logo-white-gold.png">
+    <link rel="stylesheet" th:href="@{/css/landing.css}" href="/css/landing.css">
+    <script defer th:src="@{/js/site.js}" src="/js/site.js"></script>
+</head>
+<body class="site-page landing-page">
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header" id="top">
+    <div class="landing-container nav-inner">
+        <a class="brand" th:href="@{/}" href="/" aria-label="Culuza Smart Invoice home">
+            <img class="brand-logo" th:src="@{/images/branding/culuza-logo-white-gold.png}"
+                 src="/images/branding/culuza-logo-white-gold.png"
+                 alt="Culuza Smart Invoice" width="440" height="280">
+        </a>
+
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+            <a href="#top">Home</a>
+            <a class="is-active" href="#downloads">Downloads</a>
+            <a th:href="@{/setup}" href="/setup">Setup Guide</a>
+            <a th:href="@{/support}" href="/support">Support</a>
+            <a class="button button-outline button-nav" th:href="@{/login}" href="/login">
+                Open Web App
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M5 12h14"></path>
+                    <path d="m13 6 6 6-6 6"></path>
+                </svg>
+            </a>
+        </nav>
+    </div>
+</header>
+
+<main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+        <span class="hero-rings hero-rings-left" aria-hidden="true"></span>
+        <span class="hero-rings hero-rings-right" aria-hidden="true"></span>
+
+        <div class="landing-container hero-content">
+            <h1 id="hero-title">Download Kora Smart Client</h1>
+            <p class="hero-lede">
+                Issue EBM receipts, manage stock, and stay synced with VSDC across every desktop, mobile, and POS device.
+            </p>
+
+            <div class="hero-actions">
+                <a class="button button-gold button-lg" href="#downloads">
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M3 5.5 10.5 4.4v7.1H3V5.5Zm8.3-1.2L21 3v8.5h-9.7V4.3ZM3 12.5h7.5v7.1L3 18.5v-6Zm8.3 0H21V21l-9.7-1.3v-7.2Z" fill="currentColor" stroke="none"></path>
+                    </svg>
+                    Download for Windows (64-bit)
+                    <svg class="icon icon-download" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M12 3v12"></path>
+                        <path d="m7 10 5 5 5-5"></path>
+                        <path d="M5 21h14"></path>
+                    </svg>
+                </a>
+            </div>
+
+            <p class="hero-meta">
+                <span>Version 1.0.0</span>
+                <span aria-hidden="true">•</span>
+                <span>68 MB</span>
+                <span aria-hidden="true">•</span>
+                <span>Windows 10 &amp; 11</span>
+                <span aria-hidden="true">•</span>
+                <span>Not your OS? <a href="#downloads">Choose below</a></span>
+            </p>
+
+            <ul class="trust-row" aria-label="Key capabilities">
+                <li>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M12 3 5 6v6c0 4.4 3 7.8 7 9 4-1.2 7-4.6 7-9V6l-7-3Z"></path>
+                        <path d="m9 12 2 2 4-4"></path>
+                    </svg>
+                    VSDC Ready
+                </li>
+                <li>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M20 11a8 8 0 0 0-14.7-4L3 9"></path>
+                        <path d="M3 4v5h5"></path>
+                        <path d="M4 13a8 8 0 0 0 14.7 4L21 15"></path>
+                        <path d="M21 20v-5h-5"></path>
+                    </svg>
+                    Offline &amp; Online Sync
+                </li>
+                <li>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <rect x="5" y="10" width="14" height="10" rx="2"></rect>
+                        <path d="M8 10V7a4 4 0 0 1 8 0v3"></path>
+                    </svg>
+                    Secure TIN Login
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="section platforms" id="downloads" aria-labelledby="platforms-title">
+        <div class="landing-container">
+            <div class="section-heading">
+                <h2 id="platforms-title">All Supported Platforms</h2>
+                <p>Install Kora Smart Client on your preferred device</p>
+            </div>
+
+            <div class="platform-grid">
+                <article class="platform-card" id="windows">
+                    <div class="platform-head">
+                        <span class="platform-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24">
+                                <path d="M3 5.5 10.5 4.4v7.1H3V5.5Zm8.3-1.2L21 3v8.5h-9.7V4.3ZM3 12.5h7.5v7.1L3 18.5v-6Zm8.3 0H21V21l-9.7-1.3v-7.2Z" fill="currentColor" stroke="none"></path>
+                            </svg>
+                        </span>
+                        <div>
+                            <h3>Windows</h3>
+                            <p>Windows 10 &amp; 11 (64-bit)</p>
+                        </div>
+                    </div>
+                    <div class="platform-actions">
+                        <button class="button button-navy button-sm" type="button" data-download="Windows">
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M12 3v12"></path>
+                                <path d="m7 10 5 5 5-5"></path>
+                                <path d="M5 21h14"></path>
+                            </svg>
+                            Download .exe
+                        </button>
+                    </div>
+                    <button class="text-link text-link-button" type="button" data-download="Windows MSI">
+                        Download .msi (Enterprise)
+                    </button>
+                </article>
+
+                <article class="platform-card">
+                    <div class="platform-head">
+                        <span class="platform-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24">
+                                <path d="M16.7 12.7c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.8-1.9-3.4-1.9-1.4-.1-2.8.8-3.5.8-.7 0-1.8-.8-3-.8-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 6.9 1.1 9.1.8 1.1 1.7 2.3 3 2.3 1.2 0 1.7-.8 3.2-.8s1.9.8 3.2.8c1.3 0 2.2-1.1 3-2.2.9-1.3 1.3-2.6 1.3-2.7-.1 0-2.5-1-2.5-3.2ZM14.3 5.3c.7-.8 1.1-1.9 1-3-1 0-2.2.7-2.9 1.5-.7.8-1.2 2-1 3.1 1.1.1 2.2-.6 2.9-1.6Z" fill="currentColor" stroke="none"></path>
+                            </svg>
+                        </span>
+                        <div>
+                            <h3>macOS</h3>
+                            <p>macOS 12.0+ (Apple Silicon &amp; Intel)</p>
+                        </div>
+                    </div>
+                    <div class="platform-actions">
+                        <button class="button button-navy button-sm" type="button" data-download="macOS">
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M12 3v12"></path>
+                                <path d="m7 10 5 5 5-5"></path>
+                                <path d="M5 21h14"></path>
+                            </svg>
+                            Download .dmg
+                        </button>
+                    </div>
+                </article>
+
+                <article class="platform-card">
+                    <div class="platform-head">
+                        <span class="platform-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24">
+                                <path d="M7 9.5 5.5 7l1.2-.7L8.3 9a9 9 0 0 1 7.4 0l1.6-2.7 1.2.7L17 9.5a8 8 0 0 1 4 6.9H3a8 8 0 0 1 4-6.9Zm2.2 3.3a.9.9 0 1 0 0-1.8.9.9 0 0 0 0 1.8Zm5.6 0a.9.9 0 1 0 0-1.8.9.9 0 0 0 0 1.8Z" fill="currentColor" stroke="none"></path>
+                            </svg>
+                        </span>
+                        <div>
+                            <h3>Android &amp; Smart POS</h3>
+                            <p>Android 8.0+ Phones, Tablets &amp; POS Terminals</p>
+                        </div>
+                    </div>
+                    <div class="platform-actions">
+                        <button class="button button-navy button-sm" type="button" data-download="Google Play">
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M5 3.5v17l9-8.5-9-8.5Z" fill="currentColor" stroke="none"></path>
+                                <path d="m14 12 3-2.8 2.5 1.4c.8.5.8 1.6 0 2.1L17 14l-3-2Z" fill="currentColor" stroke="none"></path>
+                            </svg>
+                            Google Play
+                        </button>
+                        <button class="button button-white button-sm" type="button" data-download="Android APK">
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M12 3v12"></path>
+                                <path d="m7 10 5 5 5-5"></path>
+                                <path d="M5 21h14"></path>
+                            </svg>
+                            Download APK
+                        </button>
+                    </div>
+                </article>
+            </div>
+
+            <div class="platform-grid platform-grid-secondary">
+                <article class="platform-card platform-card-mobile">
+                    <div class="platform-head">
+                        <span class="platform-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24">
+                                <path d="M16.7 12.7c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.8-1.9-3.4-1.9-1.4-.1-2.8.8-3.5.8-.7 0-1.8-.8-3-.8-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 6.9 1.1 9.1.8 1.1 1.7 2.3 3 2.3 1.2 0 1.7-.8 3.2-.8s1.9.8 3.2.8c1.3 0 2.2-1.1 3-2.2.9-1.3 1.3-2.6 1.3-2.7-.1 0-2.5-1-2.5-3.2ZM14.3 5.3c.7-.8 1.1-1.9 1-3-1 0-2.2.7-2.9 1.5-.7.8-1.2 2-1 3.1 1.1.1 2.2-.6 2.9-1.6Z" fill="currentColor" stroke="none"></path>
+                            </svg>
+                        </span>
+                        <div>
+                            <h3>iPhone &amp; iPad</h3>
+                            <p>iOS 15.0 &amp; iPadOS 15.0+</p>
+                        </div>
+                    </div>
+                    <div class="platform-mobile-row">
+                        <button class="button button-navy button-sm" type="button" data-download="App Store">
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M16.7 12.7c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.8-1.9-3.4-1.9-1.4-.1-2.8.8-3.5.8-.7 0-1.8-.8-3-.8-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 6.9 1.1 9.1.8 1.1 1.7 2.3 3 2.3 1.2 0 1.7-.8 3.2-.8s1.9.8 3.2.8c1.3 0 2.2-1.1 3-2.2.9-1.3 1.3-2.6 1.3-2.7-.1 0-2.5-1-2.5-3.2ZM14.3 5.3c.7-.8 1.1-1.9 1-3-1 0-2.2.7-2.9 1.5-.7.8-1.2 2-1 3.1 1.1.1 2.2-.6 2.9-1.6Z" fill="currentColor" stroke="none"></path>
+                            </svg>
+                            App Store
+                        </button>
+                        <div class="qr-block">
+                            <span class="qr-frame">
+                                <img th:src="${loginQr}" src="" alt="QR code to open Kora web app" width="92" height="92">
+                            </span>
+                            <span class="qr-caption">Scan to open the web app</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="platform-card platform-card-web">
+                    <div class="platform-head">
+                        <span class="platform-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24">
+                                <path d="M7.5 18.5h10a4 4 0 0 0 .6-7.9 6.2 6.2 0 0 0-11.8-1.6A4.8 4.8 0 0 0 7.5 18.5Z"></path>
+                            </svg>
+                        </span>
+                        <div>
+                            <h3>Kora Smart Web</h3>
+                            <p>Run directly in Chrome, Edge, or Safari — no install needed</p>
+                        </div>
+                    </div>
+                    <div class="platform-actions">
+                        <a class="button button-gold button-sm" th:href="@{/login}" href="/login">
+                            Launch Web App
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M5 12h14"></path>
+                                <path d="m13 6 6 6-6 6"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </article>
+            </div>
+
+            <div class="steps" id="setup" aria-label="Getting started">
+                <article class="step">
+                    <span class="step-icon" aria-hidden="true">
+                        <svg class="icon" viewBox="0 0 24 24">
+                            <path d="M12 3v12"></path>
+                            <path d="m7 10 5 5 5-5"></path>
+                            <path d="M5 21h14"></path>
+                        </svg>
+                    </span>
+                    <div>
+                        <h3><span>1.</span> Download &amp; Install</h3>
+                        <p>Install Kora Smart Client on your device</p>
+                    </div>
+                </article>
+                <article class="step">
+                    <span class="step-icon" aria-hidden="true">
+                        <svg class="icon" viewBox="0 0 24 24">
+                            <circle cx="12" cy="8" r="4"></circle>
+                            <path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"></path>
+                        </svg>
+                    </span>
+                    <div>
+                        <h3><span>2.</span> Sign in with TIN &amp; User ID</h3>
+                        <p>Secure login with your RRA credentials</p>
+                    </div>
+                </article>
+                <article class="step">
+                    <span class="step-icon" aria-hidden="true">
+                        <svg class="icon" viewBox="0 0 24 24">
+                            <path d="M6 3h9l3 3v15H6V3Z"></path>
+                            <path d="M9 11h6"></path>
+                            <path d="M9 15h6"></path>
+                        </svg>
+                    </span>
+                    <div>
+                        <h3><span>3.</span> Start Invoicing</h3>
+                        <p>Issue compliant EBM receipts instantly</p>
+                    </div>
+                </article>
+            </div>
+
+            <details class="release-notes">
+                <summary>
+                    <span class="release-summary-left">
+                        <svg class="icon release-chevron" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="m6 9 6 6 6-6"></path>
+                        </svg>
+                        Version History &amp; SHA-256 Checksums
+                    </span>
+                    <span class="release-meta">
+                        <span>v1.0.0</span>
+                        <span>68 MB</span>
+                        <span>Release Notes</span>
+                    </span>
+                </summary>
+                <div class="release-body">
+                    <p><strong>Version 1.0.0</strong> is the first public release of Kora Smart Client, bringing EBM-compliant invoicing, stock control, and VSDC sync to desktop, mobile, and POS devices.</p>
+                    <p>SHA-256 checksums are published alongside every signed installer. Contact your Culuza administrator for the latest verified build.</p>
+                </div>
+            </details>
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer" id="support">
+    <div class="landing-container footer-inner">
+        <div class="footer-brand">
+            <strong>Kora Smart Client</strong>
+            <span>Culuza Smart Invoice</span>
+        </div>
+        <div class="footer-center">Rwanda Revenue Authority VSDC Compatible</div>
+        <div class="footer-right">
+            <span>&copy; 2026 Culuza. All rights reserved.</span>
+        </div>
+    </div>
+</footer>
+
+<div class="landing-toast" id="landing-toast" role="status" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>

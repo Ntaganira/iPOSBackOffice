@@ -10,7 +10,7 @@
 -->
 <html xmlns:th="http://www.thymeleaf.org"
       th:replace="~{layout/sidebar :: html(#{nav.settings}, ~{::content})}">
-<head><title>Theme settings - iPOS</title></head>
+<head><title>Theme settings - Culuza</title></head>
 <body>
 <div th:fragment="content" class="settings-page theme-page">
     <div class="page-header">
@@ -61,13 +61,13 @@
                                 <span class="theme-preset-name">Golden taupe</span>
                             </button>
                             <button type="button" class="theme-preset" data-theme-preset
-                                    data-primary="#D47E30" data-secondary="#8D5A2B" data-background="#FDFBD4" data-surface="#FFFEF7"
-                                    aria-pressed="false" aria-label="Use the Spiced chai palette">
+                                    data-primary="#F5A623" data-secondary="#0F234C" data-background="#F7F8FB" data-surface="#FFFFFF"
+                                    aria-pressed="false" aria-label="Use the Culuza palette">
                                 <span class="theme-preset-swatches" aria-hidden="true">
-                                    <span style="background:#D47E30"></span><span style="background:#8D5A2B"></span>
-                                    <span style="background:#FDFBD4"></span><span style="background:#FFFEF7"></span>
+                                    <span style="background:#F5A623"></span><span style="background:#0F234C"></span>
+                                    <span style="background:#F7F8FB"></span><span style="background:#FFFFFF"></span>
                                 </span>
-                                <span class="theme-preset-name">Spiced chai</span>
+                                <span class="theme-preset-name">Culuza</span>
                             </button>
                             <button type="button" class="theme-preset" data-theme-preset
                                     data-primary="#FFFF66" data-secondary="#FFE566" data-background="#D6D58B" data-surface="#B3B347"
@@ -151,42 +151,42 @@
                         <div class="theme-color-grid">
                             <label class="theme-color-field" for="theme-primary-picker">
                                 <span class="theme-color-bubble">
-                                    <input type="color" id="theme-primary-picker" value="#D47E30" data-theme-color="primary" aria-label="Choose the primary color">
+                                    <input type="color" id="theme-primary-picker" value="#F5A623" data-theme-color="primary" aria-label="Choose the primary color">
                                 </span>
                                 <span class="theme-color-copy">
                                     <strong>Primary</strong>
                                     <span>Actions, links and highlights</span>
-                                    <small data-theme-value="primary" th:text="${settings.themePrimary}">#D47E30</small>
+                                    <small data-theme-value="primary" th:text="${settings.themePrimary}">#F5A623</small>
                                 </span>
                             </label>
                             <label class="theme-color-field" for="theme-secondary-picker">
                                 <span class="theme-color-bubble">
-                                    <input type="color" id="theme-secondary-picker" value="#8D5A2B" data-theme-color="secondary" aria-label="Choose the secondary color">
+                                    <input type="color" id="theme-secondary-picker" value="#0F234C" data-theme-color="secondary" aria-label="Choose the secondary color">
                                 </span>
                                 <span class="theme-color-copy">
                                     <strong>Secondary</strong>
                                     <span>Supporting badges and details</span>
-                                    <small data-theme-value="secondary" th:text="${settings.themeSecondary}">#8D5A2B</small>
+                                    <small data-theme-value="secondary" th:text="${settings.themeSecondary}">#0F234C</small>
                                 </span>
                             </label>
                             <label class="theme-color-field" for="theme-background-picker">
                                 <span class="theme-color-bubble">
-                                    <input type="color" id="theme-background-picker" value="#FDFBD4" data-theme-color="background" aria-label="Choose the page background color">
+                                    <input type="color" id="theme-background-picker" value="#F7F8FB" data-theme-color="background" aria-label="Choose the page background color">
                                 </span>
                                 <span class="theme-color-copy">
                                     <strong>Background</strong>
                                     <span>The canvas behind every page</span>
-                                    <small data-theme-value="background" th:text="${settings.themeBackground}">#FDFBD4</small>
+                                    <small data-theme-value="background" th:text="${settings.themeBackground}">#F7F8FB</small>
                                 </span>
                             </label>
                             <label class="theme-color-field" for="theme-surface-picker">
                                 <span class="theme-color-bubble">
-                                    <input type="color" id="theme-surface-picker" value="#FFFEF7" data-theme-color="surface" aria-label="Choose the card surface color">
+                                    <input type="color" id="theme-surface-picker" value="#FFFFFF" data-theme-color="surface" aria-label="Choose the card surface color">
                                 </span>
                                 <span class="theme-color-copy">
                                     <strong>Surface</strong>
                                     <span>Cards, panels and tables</span>
-                                    <small data-theme-value="surface" th:text="${settings.themeSurface}">#FFFEF7</small>
+                                    <small data-theme-value="surface" th:text="${settings.themeSurface}">#FFFFFF</small>
                                 </span>
                             </label>
                         </div>
@@ -217,7 +217,7 @@
                              th:style="|--preview-primary: ${settings.themePrimary}; --preview-secondary: ${settings.themeSecondary}; --preview-background: ${settings.themeBackground}; --preview-surface: ${settings.themeSurface};|">
                             <div id="preview-backoffice" class="backoffice-mock" data-preview-pane="backoffice" role="tabpanel">
                                 <div class="bo-mock-sidebar">
-                                    <div class="bo-mock-brand"><i>iP</i><span>iPOS</span></div>
+                                    <div class="bo-mock-brand"><i>C</i><span>Culuza</span></div>
                                     <div class="bo-mock-menu">
                                         <span class="bo-mock-label">Main menu</span>
                                         <span class="bo-mock-item"><i></i>Point of sale</span>
@@ -241,7 +241,7 @@
                             </div>
                             <div id="preview-pos" class="pos-mock" data-preview-pane="pos" role="tabpanel" hidden>
                                 <div class="pos-mock-top">
-                                    <span class="pos-mock-brand"><i>iP</i> POS</span>
+                                    <span class="pos-mock-brand"><i>C</i> Culuza POS</span>
                                     <span class="pos-mock-search">Search products</span>
                                     <span class="pos-mock-avatar">AN</span>
                                 </div>

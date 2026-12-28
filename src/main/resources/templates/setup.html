@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+
+<!--
+  - Project   : iPOS - Point of Sale, Stock and Back-Office
+  - Package   : templates
+  - File      : setup.html
+  - Date      : 2026. 12. 27.
+  - User      : Heritier NTAGANIRA
+  - Desc      : Public Kora Smart setup guide page.
+-->
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#11244C">
+    <meta name="description" content="Follow the Kora Smart setup guide to install the client, connect VSDC credentials, configure a printer, and issue your first compliant receipt.">
+    <title>Kora Smart Setup Guide | Culuza Smart Invoice</title>
+    <link rel="icon" type="image/png" th:href="@{/images/branding/culuza-icon.png}" href="/images/branding/culuza-icon.png">
+    <link rel="stylesheet" th:href="@{/css/landing.css}" href="/css/landing.css">
+    <link rel="stylesheet" th:href="@{/css/setup.css}" href="/css/setup.css">
+    <script defer th:src="@{/js/site.js}" src="/js/site.js"></script>
+    <script defer th:src="@{/js/setup.js}" src="/js/setup.js"></script>
+</head>
+<body class="site-page setup-page">
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header" id="top">
+    <div class="landing-container nav-inner">
+        <a class="brand" th:href="@{/}" href="/" aria-label="Culuza Smart Invoice home">
+            <img class="brand-logo" th:src="@{/images/branding/culuza-logo-white-gold.png}"
+                 src="/images/branding/culuza-logo-white-gold.png"
+                 alt="Culuza Smart Invoice" width="440" height="280">
+        </a>
+
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+            <a th:href="@{/}" href="/">Home</a>
+            <a href="/#downloads">Downloads</a>
+            <a class="is-active" th:href="@{/setup}" href="/setup">Setup Guide</a>
+            <a th:href="@{/support}" href="/support">Support</a>
+            <a class="button button-outline button-nav" th:href="@{/login}" href="/login">
+                Open Web App
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M5 12h14"></path>
+                    <path d="m13 6 6 6-6 6"></path>
+                </svg>
+            </a>
+        </nav>
+    </div>
+</header>
+
+<main id="main">
+    <section class="page-hero setup-hero" aria-labelledby="setup-title">
+        <span class="hero-rings hero-rings-left" aria-hidden="true"></span>
+        <span class="hero-rings hero-rings-right" aria-hidden="true"></span>
+
+        <div class="landing-container page-hero-content">
+            <h1 id="setup-title">Kora Smart Setup Guide</h1>
+            <p>Follow these 4 simple steps to install Kora Smart, connect your VSDC credentials, and issue your first compliant receipt.</p>
+
+            <div class="platform-tabs" role="tablist" aria-label="Choose your platform">
+                <button class="platform-tab is-active" type="button" role="tab" aria-selected="true" aria-controls="step-1" data-platform="windows">
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M3 5.5 10.5 4.4v7.1H3V5.5Zm8.3-1.2L21 3v8.5h-9.7V4.3ZM3 12.5h7.5v7.1L3 18.5v-6Zm8.3 0H21V21l-9.7-1.3v-7.2Z" fill="currentColor" stroke="none"></path>
+                    </svg>
+                    Windows
+                </button>
+                <button class="platform-tab" type="button" role="tab" aria-selected="false" aria-controls="step-1" data-platform="macos">
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M16.7 12.7c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.8-1.9-3.4-1.9-1.4-.1-2.8.8-3.5.8-.7 0-1.8-.8-3-.8-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 6.9 1.1 9.1.8 1.1 1.7 2.3 3 2.3 1.2 0 1.7-.8 3.2-.8s1.9.8 3.2.8c1.3 0 2.2-1.1 3-2.2.9-1.3 1.3-2.6 1.3-2.7-.1 0-2.5-1-2.5-3.2ZM14.3 5.3c.7-.8 1.1-1.9 1-3-1 0-2.2.7-2.9 1.5-.7.8-1.2 2-1 3.1 1.1.1 2.2-.6 2.9-1.6Z" fill="currentColor" stroke="none"></path>
+                    </svg>
+                    macOS
+                </button>
+                <button class="platform-tab" type="button" role="tab" aria-selected="false" aria-controls="step-1" data-platform="android">
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M7 9.5 5.5 7l1.2-.7L8.3 9a9 9 0 0 1 7.4 0l1.6-2.7 1.2.7L17 9.5a8 8 0 0 1 4 6.9H3a8 8 0 0 1 4-6.9Zm2.2 3.3a.9.9 0 1 0 0-1.8.9.9 0 0 0 0 1.8Zm5.6 0a.9.9 0 1 0 0-1.8.9.9 0 0 0 0 1.8Z" fill="currentColor" stroke="none"></path>
+                    </svg>
+                    Android &amp; POS
+                </button>
+                <button class="platform-tab" type="button" role="tab" aria-selected="false" aria-controls="step-1" data-platform="ios">
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M16.7 12.7c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.8-1.9-3.4-1.9-1.4-.1-2.8.8-3.5.8-.7 0-1.8-.8-3-.8-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 6.9 1.1 9.1.8 1.1 1.7 2.3 3 2.3 1.2 0 1.7-.8 3.2-.8s1.9.8 3.2.8c1.3 0 2.2-1.1 3-2.2.9-1.3 1.3-2.6 1.3-2.7-.1 0-2.5-1-2.5-3.2ZM14.3 5.3c.7-.8 1.1-1.9 1-3-1 0-2.2.7-2.9 1.5-.7.8-1.2 2-1 3.1 1.1.1 2.2-.6 2.9-1.6Z" fill="currentColor" stroke="none"></path>
+                    </svg>
+                    iOS / iPadOS
+                </button>
+                <button class="platform-tab" type="button" role="tab" aria-selected="false" aria-controls="step-1" data-platform="web">
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M7.5 18.5h10a4 4 0 0 0 .6-7.9 6.2 6.2 0 0 0-11.8-1.6A4.8 4.8 0 0 0 7.5 18.5Z"></path>
+                    </svg>
+                    Web Portal
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section class="setup-section" aria-label="Setup steps">
+        <div class="landing-container setup-layout">
+            <aside class="setup-aside">
+                <nav class="setup-toc" aria-label="On this page">
+                    <h2>On This Page</h2>
+                    <a class="is-active" href="#step-1"><span class="toc-dot"></span>1. Download &amp; Install</a>
+                    <a href="#step-2"><span class="toc-dot"></span>2. Initialize TIN &amp; Branch</a>
+                    <a href="#step-3"><span class="toc-dot"></span>3. Configure Receipt Printer</a>
+                    <a href="#step-4"><span class="toc-dot"></span>4. Register Items &amp; Issue Receipt</a>
+                    <a href="#troubleshooting"><span class="toc-dot"></span>Troubleshooting &amp; Checklist</a>
+                </nav>
+
+                <div class="setup-help-card">
+                    <span class="setup-help-icon" aria-hidden="true">
+                        <svg class="icon" viewBox="0 0 24 24">
+                            <path d="M4 13v-1a8 8 0 0 1 16 0v1"></path>
+                            <rect x="2.5" y="13" width="4" height="6" rx="1.5"></rect>
+                            <rect x="17.5" y="13" width="4" height="6" rx="1.5"></rect>
+                            <path d="M18 19a3 3 0 0 1-3 3h-2"></path>
+                        </svg>
+                    </span>
+                    <div>
+                        <strong>Need hands-on help?</strong>
+                        <a th:href="@{/support}" href="/support">Contact Support <span aria-hidden="true">→</span></a>
+                    </div>
+                </div>
+            </aside>
+
+            <div class="setup-steps">
+                <article class="setup-card" id="step-1" role="tabpanel">
+                    <span class="step-label">STEP 1</span>
+                    <h2>Download &amp; Install Kora Smart</h2>
+                    <p id="download-description">Download the Windows installer (.exe) for your device and run setup. Follow the on-screen prompts to complete installation.</p>
+                    <div class="requirements-row">
+                        <span class="requirements-icon" aria-hidden="true">
+                            <svg class="icon" viewBox="0 0 24 24">
+                                <path d="M12 3v12"></path>
+                                <path d="m7 10 5 5 5-5"></path>
+                                <path d="M5 21h14"></path>
+                            </svg>
+                        </span>
+                        <p><strong>System Requirements:</strong> <span id="system-requirements">Windows 10/11 (64-bit), 4 GB RAM, internet connection for initial VSDC sync.</span></p>
+                        <a class="button button-navy button-sm" id="download-link" th:href="@{/}" href="/#downloads">Go to Downloads <span aria-hidden="true">→</span></a>
+                    </div>
+                </article>
+
+                <article class="setup-card" id="step-2">
+                    <span class="step-label">STEP 2</span>
+                    <h2>Initialize Your TIN, Branch &amp; VSDC Credentials</h2>
+                    <p>Enter your business details provided by the Rwanda Revenue Authority (RRA).</p>
+                    <form class="initialize-form" id="initialize-form" novalidate>
+                        <label>
+                            <span>TIN Number</span>
+                            <input id="tin-number" name="tinNumber" type="text" inputmode="numeric" value="100000000" autocomplete="off" required>
+                        </label>
+                        <label>
+                            <span>Branch ID</span>
+                            <input id="branch-id" name="branchId" type="text" value="00 (Main Branch)" autocomplete="off" required>
+                        </label>
+                        <label>
+                            <span>Device Serial / SDC ID</span>
+                            <input id="device-serial" name="deviceSerial" type="text" value="RW-VSDC-1002498" autocomplete="off" required>
+                        </label>
+                        <button class="button button-white button-sm" type="submit">Initialize Device</button>
+                    </form>
+                </article>
+
+                <article class="setup-card" id="step-3">
+                    <span class="step-label">STEP 3</span>
+                    <h2>Configure Thermal (80mm) or A4 Printer</h2>
+                    <p>Set up your default printer to issue instant tax-compliant receipts.</p>
+                    <div class="printer-options">
+                        <button class="printer-option is-selected" type="button" data-printer="80mm Thermal POS Printer" aria-pressed="true">
+                            <strong>80mm Thermal POS Printer</strong>
+                            <span>USB / Bluetooth · 80mm roll</span>
+                        </button>
+                        <button class="printer-option" type="button" data-printer="A4 Standard Office Printer" aria-pressed="false">
+                            <strong>A4 Standard Office Printer</strong>
+                            <span>Standard paper · PDF</span>
+                        </button>
+                        <button class="button button-white button-sm print-test" id="print-test" type="button">
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M6 9V3h12v6"></path>
+                                <rect x="3" y="9" width="18" height="8" rx="2"></rect>
+                                <path d="M6 14h12v7H6z"></path>
+                            </svg>
+                            Print Test Receipt
+                        </button>
+                    </div>
+                </article>
+
+                <article class="setup-card" id="step-4">
+                    <span class="step-label">STEP 4</span>
+                    <h2>Register Items &amp; Issue Your First Receipt</h2>
+                    <p>Ready to bill your customers? Ensure these final checks are complete:</p>
+                    <ul class="setup-checklist">
+                        <li>
+                            <input type="checkbox" checked>
+                            <span>Check tax codes mapped correctly (Tax A 18%, Tax B Exempt, etc.)</span>
+                        </li>
+                        <li>
+                            <input type="checkbox" checked>
+                            <span>Sync item classification codes with RRA catalog</span>
+                        </li>
+                        <li>
+                            <input type="checkbox" checked>
+                            <span>Issue a test receipt and verify VSDC QR code sync</span>
+                        </li>
+                    </ul>
+                    <p class="setup-ready">
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="m12 3 1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3Z"></path>
+                            <path d="m19 16 .7 2.3L22 19l-2.3.7L19 22l-.7-2.3L16 19l2.3-.7L19 16Z"></path>
+                        </svg>
+                        You are now fully operational and RRA tax-compliant!
+                    </p>
+                </article>
+
+                <article class="setup-card setup-card-help" id="troubleshooting">
+                    <span class="step-label">NEED HELP?</span>
+                    <h2>Troubleshooting &amp; Checklist</h2>
+                    <p>If a step does not go as expected, review the checklist or reach the Culuza support team for hands-on help with installation, VSDC sync, and printer setup.</p>
+                    <div class="setup-actions">
+                        <a class="button button-gold button-sm" th:href="@{/support}" href="/support">Open Support Center <span aria-hidden="true">→</span></a>
+                        <a class="button button-white button-sm" th:href="@{/}" href="/">Back to Downloads</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer" id="support">
+    <div class="landing-container footer-inner">
+        <div class="footer-brand">
+            <strong>Kora Smart Client</strong>
+            <span>Culuza Smart Invoice</span>
+        </div>
+        <div class="footer-center">Rwanda Revenue Authority VSDC Compatible</div>
+        <div class="footer-right">
+            <span>&copy; 2026 Culuza. All rights reserved.</span>
+        </div>
+    </div>
+</footer>
+
+<div class="landing-toast" id="landing-toast" role="status" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>

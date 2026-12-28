@@ -66,16 +66,16 @@ public class ShopSetting extends TenantScopedEntity {
     private String logoPath;
 
     @Column(name = "theme_primary", nullable = false, length = 7)
-    private String themePrimary = "#D47E30";
+    private String themePrimary = "#F5A623";
 
     @Column(name = "theme_secondary", nullable = false, length = 7)
-    private String themeSecondary = "#8D5A2B";
+    private String themeSecondary = "#0F234C";
 
     @Column(name = "theme_background", nullable = false, length = 7)
-    private String themeBackground = "#FDFBD4";
+    private String themeBackground = "#F7F8FB";
 
     @Column(name = "theme_surface", nullable = false, length = 7)
-    private String themeSurface = "#FFFEF7";
+    private String themeSurface = "#FFFFFF";
 
     @Column(nullable = false, length = 8)
     private String currency = "RWF";
